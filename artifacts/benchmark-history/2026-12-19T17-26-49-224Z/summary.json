@@ -1,0 +1,110 @@
+{
+  "environment": {
+    "run": "2026-12-19T17-26-49-224Z",
+    "cpu": "Intel(R) Core(TM) i5-10300H CPU @ 2.50GHz",
+    "logicalCPUs": 8,
+    "ramBytes": 17007882240,
+    "os": "win32 10.0.26300 x64",
+    "node": "v24.18.0",
+    "browser": "141.0.7390.37",
+    "browserMode": "headless Chromium, fresh context",
+    "tls": "self-signed local TLS; Playwright ignores certificate trust errors only in this context",
+    "versions": {
+      "@prototype/protocol": "0.1.0",
+      "express": "5.1.0",
+      "express-rate-limit": "8.7.6",
+      "helmet": "8.1.0",
+      "react": "19.1.1",
+      "react-dom": "19.1.1",
+      "zod": "4.6.7",
+      "@eslint/js": "9.36.0",
+      "@playwright/test": "1.56.1",
+      "@types/express": "5.0.3",
+      "@types/node": "24.7.2",
+      "@types/react": "19.1.16",
+      "@types/react-dom": "19.1.9",
+      "@vitejs/plugin-react": "5.0.4",
+      "eslint": "9.36.0",
+      "selfsigned": "3.0.1",
+      "tsx": "4.20.6",
+      "typescript": "5.9.3",
+      "typescript-eslint": "8.76.0",
+      "vite": "7.3.8",
+      "@noble/curves": "1.9.7"
+    },
+    "commit": "ea367aaf06aaaa0b2ce959e08ab37b32ede53a27",
+    "workingTree": "M README.md\n?? .env.example\n?? .gitignore\n?? Codex-Implementation-Prompt.md\n?? ECC-Schnorr.html\n?? artifacts/\n?? client/\n?? docs/\n?? eslint.config.js\n?? index.html\n?? package-lock.json\n?? package.json\n?? packages/\n?? playwright.config.ts\n?? scripts/\n?? server/\n?? tests/\n?? tsconfig.json\n?? vite.config.ts",
+    "database": ".local/benchmark-2026-12-19T17-26-49-224Z.sqlite",
+    "rateLimit": "unchanged 240 requests/minute; 850ms between attempts",
+    "clock": "performance.now() in executing browser or server process",
+    "storage": 0
+  },
+  "operations": {
+    "browser_key_generation": {
+      "attempts": 1000,
+      "failures": 0,
+      "warmups": 100,
+      "warmupFailures": 0,
+      "count": 1000,
+      "mean": 0.35210000044107437,
+      "median": 0.30000001192092896,
+      "p95": 0.5,
+      "sampleSD": 0.08368149469116179
+    },
+    "browser_commitment": {
+      "attempts": 1000,
+      "failures": 0,
+      "warmups": 100,
+      "warmupFailures": 0,
+      "count": 1000,
+      "mean": 0.35810000002384185,
+      "median": 0.30000001192092896,
+      "p95": 0.5,
+      "sampleSD": 0.08684429619262175
+    },
+    "browser_response": {
+      "attempts": 1000,
+      "failures": 0,
+      "warmups": 100,
+      "warmupFailures": 0,
+      "count": 1000,
+      "mean": 0.01679999989271164,
+      "median": 0,
+      "p95": 0.10000002384185791,
+      "sampleSD": 0.037405335732868875
+    },
+    "server_challenge": {
+      "attempts": 1000,
+      "failures": 0,
+      "warmups": 100,
+      "warmupFailures": 0,
+      "count": 1000,
+      "mean": 0.014173599999994622,
+      "median": 0.012899999999717693,
+      "p95": 0.022800000000643195,
+      "sampleSD": 0.005351568211520673
+    },
+    "server_verification": {
+      "attempts": 1000,
+      "failures": 0,
+      "warmups": 100,
+      "warmupFailures": 0,
+      "count": 1000,
+      "mean": 5.507686699999976,
+      "median": 5.293950000000223,
+      "p95": 6.9870000000009895,
+      "sampleSD": 1.0256680370057334
+    },
+    "https_full_login": {
+      "attempts": 1000,
+      "failures": 0,
+      "warmups": 100,
+      "warmupFailures": 0,
+      "count": 1000,
+      "mean": 36.459300001204014,
+      "median": 33.09999996423721,
+      "p95": 54.39999997615814,
+      "sampleSD": 10.46340653821245
+    }
+  }
+}

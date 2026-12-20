@@ -1,0 +1,50 @@
+
+> ecc-schnorr-prototype@0.1.0 test
+> tsx --test tests/protocol.test.ts tests/server.test.ts
+
+✔ P-256 Appendix A fixture and independent OpenSSL points (82.6493ms)
+✔ zero response uses the identity term (8.6265ms)
+✔ maximum legal response accepted by parser (8.0848ms)
+✔ reject padding Base64URL (0.2978ms)
+✔ reject invalid alphabet Base64URL (0.117ms)
+✔ reject noncanonical trailing bits Base64URL (0.1314ms)
+✔ reject short Base64URL (0.1207ms)
+✔ reject long Base64URL (0.0821ms)
+✔ reject empty Base64URL (0.0985ms)
+✔ reject infinity point (0.2023ms)
+✔ reject uncompressed point (0.0953ms)
+✔ reject bad prefix point (0.1305ms)
+✔ reject invalid coordinates point (0.191ms)
+✔ reject zero challenge (0.1946ms)
+✔ reject out of range response (2.5242ms)
+✔ retire nonce after answer and after cancellation (3.1704ms)
+✔ CSPRNG scalar boundaries (0.706ms)
+✔ rejection sampling rejects zero, n and oversized candidates (0.609ms)
+✔ canonical username and empty input (0.5539ms)
+✔ successful enrollment, login, protected route and logout revocation (240.0703ms)
+✔ empty, duplicate canonical names, unknown accounts and strict schemas (91.5085ms)
+✔ wrong purpose and browser context do not consume (131.0751ms)
+✔ expired transaction cannot create a session (79.9244ms)
+✔ missing response consumes transaction even after reopening database connection (144.4724ms)
+✔ wrong type consumes transaction even after reopening database connection (89.2606ms)
+✔ short response consumes transaction even after reopening database connection (84.1258ms)
+✔ out of range consumes transaction even after reopening database connection (81.2822ms)
+✔ padded response consumes transaction even after reopening database connection (81.4501ms)
+✔ unknown response field consumes a matching transaction (78.449ms)
+✔ wrong key and altered response fail; a fresh retry succeeds (147.3045ms)
+✔ altered commitment rejected (62.6355ms)
+✔ invalid points rejected before transaction creation (31.8421ms)
+✔ old response does not verify under a distinct challenge (85.1595ms)
+✔ two concurrent valid verifications give exactly one success and one persisted session (76.1328ms)
+✔ concurrent enrollment enforces unique usernames in SQLite (54.5544ms)
+✔ expired session and absent session denied (97.2248ms)
+✔ Origin validation and input size limit (28.9631ms)
+✔ rate limit remains active (2011.5722ms)
+ℹ tests 38
+ℹ suites 0
+ℹ pass 38
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4802.3473

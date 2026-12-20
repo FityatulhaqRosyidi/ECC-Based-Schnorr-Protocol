@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+.local/
+*.sqlite*
+*.db*
+*.pem
+*.key
+*.pfx
+test-results/
+playwright-report/
+artifacts/screenshots/

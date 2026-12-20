@@ -1,0 +1,45 @@
+{
+  "name": "ecc-schnorr-prototype",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24.15.0 <25" },
+  "workspaces": ["packages/protocol"],
+  "scripts": {
+    "certs": "tsx scripts/certs.ts",
+    "browser:install": "tsx scripts/browser-install.ts",
+    "dev": "tsx server/main.ts --dev",
+    "start": "tsx server/main.ts",
+    "migrate": "tsx scripts/migrate.ts",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test tests/protocol.test.ts tests/server.test.ts",
+    "test:e2e": "playwright test",
+    "build": "tsc --noEmit && vite build",
+    "benchmark": "tsx scripts/benchmark.ts"
+  },
+  "dependencies": {
+    "@prototype/protocol": "0.1.0",
+    "express": "5.1.0",
+    "express-rate-limit": "8.7.6",
+    "helmet": "8.1.0",
+    "react": "19.1.1",
+    "react-dom": "19.1.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@eslint/js": "9.36.0",
+    "@playwright/test": "1.56.1",
+    "@types/express": "5.0.3",
+    "@types/node": "24.7.2",
+    "@types/react": "19.1.16",
+    "@types/react-dom": "19.1.9",
+    "@vitejs/plugin-react": "5.0.4",
+    "eslint": "9.36.0",
+    "selfsigned": "3.0.1",
+    "tsx": "4.20.6",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.76.0",
+    "vite": "7.3.8"
+  }
+}
